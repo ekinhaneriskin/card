@@ -1,7 +1,7 @@
 BEGIN:VCARD
 VERSION:3.0
-N:Erişkin;Ekinhan;;;
-FN:Ekinhan Erişkin
+N:Eriskin;Ekinhan;;;
+FN:Ekinhan Eriskin
 ORG:Süleyman Demirel University
 TITLE:Associate Professor
 ROLE:Transportation Engineering & AI Modeling
@@ -36,19 +36,5 @@ item11.URL:https://www.google.com/maps/search/?api=1&query=S%C3%BCleyman%20
  slek%20Y%C3%BCksekokulu%2C%20Do%C4%9Fu%20Yerle%C5%9Fkesi%2C%20Isparta%2C%2
  0T%C3%BCrkiye
 item11.X-ABLabel:Work location (Google Maps)
-NOTE:Transportation Engineering & AI Modeling\nWhatsApp: @ekinhan_eriskin\n
- Digital business card: https://card.ekinhaneriskin.com/\nPersonal website:
-  https://www.ekinhaneriskin.com/\nLinkedIn: https://www.linkedin.com/in/ek
- inhaneriskin\nResearchGate: https://www.researchgate.net/profile/Ekinhan-E
- riskin\nUniversity: https://w3.sdu.edu.tr/personel/05437\nGoogle Scholar: 
- https://scholar.google.com/citations?user=L8vpWnUAAAAJ&hl=en\nORCID: https
- ://orcid.org/0000-0002-0087-0933\nScopus: https://www.scopus.com/authid/de
- tail.uri?authorId=57039193000\nWeb of Science: https://www.webofscience.co
- m/wos/author/record/N-1821-2016\nGitHub: https://github.com/ekinhaneriskin
- \nWhatsApp: https://wa.me/ekinhan_eriskin\nWork address: Süleyman Demirel
-  Üniversitesi\, Isparta Sağlık Hizmetleri Meslek Yüksekokulu\, Doğu Y
- erleşkesi\, Çünür 32260 Isparta\, Türkiye\nWork location: https://www
- .google.com/maps/search/?api=1&query=S%C3%BCleyman%20Demirel%20%C3%9Cniver
- sitesi%20Isparta%20Sa%C4%9Fl%C4%B1k%20Hizmetleri%20Meslek%20Y%C3%BCksekoku
- lu%2C%20Do%C4%9Fu%20Yerle%C5%9Fkesi%2C%20Isparta%2C%20T%C3%BCrkiye
+NOTE:
 END:VCARD
