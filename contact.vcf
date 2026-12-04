@@ -1,11 +1,47 @@
 BEGIN:VCARD
 VERSION:3.0
 N:Erişkin;Ekinhan;;;Ph.D.
-FN:Ekinhan Erişkin, Ph.D.
+FN:Ekinhan Erişkin\, Ph.D.
 ORG:Süleyman Demirel University
-TITLE:Associate Professor | Transportation Engineering & AI Modeling
+TITLE:Associate Professor
+ROLE:Transportation Engineering & AI Modeling
 TEL;TYPE=WORK,VOICE:+902462114649
 EMAIL;TYPE=INTERNET,WORK:ekinhaneriskin@sdu.edu.tr
-URL:https://www.ekinhaneriskin.com/
-ADR;TYPE=WORK:;;;Isparta;;;Türkiye
+ADR;TYPE=WORK:;;;Isparta;;32260;Türkiye
+URL:https://card.ekinhaneriskin.com/
+item1.URL:https://www.ekinhaneriskin.com/
+item1.X-ABLabel:Personal website
+item2.URL:https://www.linkedin.com/in/ekinhaneriskin
+item2.X-ABLabel:LinkedIn
+item3.URL:https://www.researchgate.net/profile/Ekinhan-Eriskin
+item3.X-ABLabel:ResearchGate
+item4.URL:https://w3.sdu.edu.tr/personel/05437
+item4.X-ABLabel:University
+item5.URL:https://scholar.google.com/citations?user=L8vpWnUAAAAJ&hl=en
+item5.X-ABLabel:Google Scholar
+item6.URL:https://orcid.org/0000-0002-0087-0933
+item6.X-ABLabel:ORCID
+item7.URL:https://www.scopus.com/authid/detail.uri?authorId=57039193000
+item7.X-ABLabel:Scopus
+item8.URL:https://www.webofscience.com/wos/author/record/N-1821-2016
+item8.X-ABLabel:Web of Science
+item9.URL:https://github.com/ekinhaneriskin
+item9.X-ABLabel:GitHub
+item10.URL:https://wa.me/ekinhan_eriskin
+item10.X-ABLabel:WhatsApp
+X-SOCIALPROFILE;TYPE=linkedin:https://www.linkedin.com/in/ekinhaneriskin
+X-SOCIALPROFILE;TYPE=researchgate:https://www.researchgate.net/profile/Ekin
+ han-Eriskin
+X-SOCIALPROFILE;TYPE=whatsapp:https://wa.me/ekinhan_eriskin
+X-WHATSAPP:@ekinhan_eriskin
+NOTE:Transportation Engineering & AI Modeling\nWhatsApp: @ekinhan_eriskin\n
+ Digital business card: https://card.ekinhaneriskin.com/\nPersonal website:
+  https://www.ekinhaneriskin.com/\nLinkedIn: https://www.linkedin.com/in/ek
+ inhaneriskin\nResearchGate: https://www.researchgate.net/profile/Ekinhan-E
+ riskin\nUniversity: https://w3.sdu.edu.tr/personel/05437\nGoogle Scholar: 
+ https://scholar.google.com/citations?user=L8vpWnUAAAAJ&hl=en\nORCID: https
+ ://orcid.org/0000-0002-0087-0933\nScopus: https://www.scopus.com/authid/de
+ tail.uri?authorId=57039193000\nWeb of Science: https://www.webofscience.co
+ m/wos/author/record/N-1821-2016\nGitHub: https://github.com/ekinhaneriskin
+ \nWhatsApp: https://wa.me/ekinhan_eriskin
 END:VCARD
