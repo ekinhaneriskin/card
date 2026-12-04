@@ -10,9 +10,9 @@ EMAIL;TYPE=INTERNET,WORK:ekinhaneriskin@sdu.edu.tr
 ADR;TYPE=WORK:;;Süleyman Demirel Üniversitesi\nIsparta Sağlık Hizmetler
  i Meslek Yüksekokulu\nDoğu Yerleşkesi\, Çünür;Isparta;;32260;Türkiy
  e
-URL:https://card.ekinhaneriskin.com/
-item1.URL:https://www.ekinhaneriskin.com/
-item1.X-ABLabel:Personal website
+URL:https://www.ekinhaneriskin.com/
+item1.URL:https://card.ekinhaneriskin.com/
+item1.X-ABLabel:VCard
 item2.URL:https://www.linkedin.com/in/ekinhaneriskin
 item2.X-ABLabel:LinkedIn
 item3.URL:https://www.researchgate.net/profile/Ekinhan-Eriskin
